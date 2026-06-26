@@ -1,5 +1,3 @@
-	
-	
 rest(1.34, bpm)
 keypress("W", x, bpm)
 rest(0.481, bpm)
